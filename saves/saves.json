@@ -1,0 +1,22 @@
+{
+  "slots": [
+    {
+      "high_score": 4500,
+      "best_time": 122,
+      "runs": 9,
+      "last_character": "bolt"
+    },
+    {
+      "high_score": 1870,
+      "best_time": 130,
+      "runs": 7,
+      "last_character": "kaira"
+    },
+    {
+      "high_score": 3146,
+      "best_time": 636,
+      "runs": 3,
+      "last_character": "kaira"
+    }
+  ]
+}
